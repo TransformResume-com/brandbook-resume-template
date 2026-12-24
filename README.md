@@ -10,6 +10,14 @@
 
 A one-page resume with a photo for fresh MBA and PGDM graduates in marketing and brand management. A large first name in a display serif sits beside a small square photo, followed by education with CAT percentile and CGPA, summer internships, live projects in a two-column grid with a campaign line each, positions of responsibility and academic achievements. Aubergine-black text with one citrus-yellow accent.
 
+## Who this is for
+
+A one-page resume with a photo for fresh MBA and PGDM graduates in marketing and brand management.
+
+## Keywords
+
+Brandbook resume template, Brandbook resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
